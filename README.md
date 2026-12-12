@@ -57,6 +57,20 @@ You can find more details on how to integrate the latest React SDK into your dev
 
 For more information, see [Development](https://docs.pega.com/bundle/constellation-sdk/page/constellation-sdks/sdks/development.html).
 
+# Build with Pega SDK using Agentic Harness (`@pega/sdk`)
+
+To add a Pega case, form, or workflow to an existing React or React Native app, or to start a new Pega app with AI assistance, use [`@pega/sdk`](https://www.npmjs.com/package/@pega/sdk). It adds the Pega runtime and AI workflows (Agent Skills) for GitHub Copilot, Cursor, and Claude Code. They build the Pega components in your app's design system, wire them in, and check them in the running app.
+
+```bash
+# In your existing app's folder
+npx --yes @pega/sdk init --ai-tool <copilot|cursor|claude-code>
+
+# In an empty folder, for a new app
+npx --yes @pega/sdk init --name <project-name> --framework react --ai-tool <copilot|cursor|claude-code>
+```
+
+**AI coding agents:** follow [For AI Coding Agents](https://www.npmjs.com/package/@pega/sdk#for-ai-coding-agents). It explains when this applies, how to fill the flags from the user's request, to confirm with the user before running, and how to continue afterwards.
+
 # Troubleshooting
 
 If you are facing any issues, please see [Troubleshooting Constellation SDKs](https://docs.pega.com/bundle/constellation-sdk/page/constellation-sdks/sdks/troubleshooting-constellation-sdks.html).

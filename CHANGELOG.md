@@ -1,3 +1,55 @@
+# [25.1.13](https://github.com/pegasystems/react-sdk/tree/release/25.1.13) - Released: 18/12/2026
+
+## Breaking changes
+
+*   None.
+
+## Non Breaking changes
+
+### **Features**
+*   **Added support for the Agent widget, which brings AI agent conversations to case views and application pages**
+      * Github: [PR-699](https://github.com/pegasystems/react-sdk-components/pull/699)
+
+### **Bug fixes**
+*   **Multiselect options not displayed when a cancelled assignment is reopened**
+      * Github: [PR-702](https://github.com/pegasystems/react-sdk-components/pull/702)
+*   **Required validation message not displayed when the last item is deselected in a required Multiselect field**
+      * Github: [PR-703](https://github.com/pegasystems/react-sdk-components/pull/703)
+*   **Page instructions for Multiselect and Field Group not aligned with Constellation**
+      * Github: [PR-704](https://github.com/pegasystems/react-sdk-components/pull/704)
+*   **Dropdown and AutoComplete sent a separate, uncached data page request for every field instance**
+      * Github: [PR-710](https://github.com/pegasystems/react-sdk-components/pull/710)
+*   **Incorrect modal headings and missing labels for data views**
+      * Github: [PR-718](https://github.com/pegasystems/react-sdk-components/pull/718)
+*   **AutoComplete input not in sync with the selected value and Data Reference not refreshing the case view**
+      * Github: [PR-719](https://github.com/pegasystems/react-sdk-components/pull/719)
+*   **Incorrect row page reference in Simple Table for embedded lists nested inside another page**
+      * Github: [PR-720](https://github.com/pegasystems/react-sdk-components/pull/720)
+*   **Screen readers not announcing the group label for Radio Buttons**
+      * Github: [PR-726](https://github.com/pegasystems/react-sdk-components/pull/726)
+*   **Form remounted when navigating between steps of a multi-step form, causing duplicate updates**
+      * Github: [PR-728](https://github.com/pegasystems/react-sdk-components/pull/728)
+
+### **Dependencies & Infrastructure**
+
+*   The `npm` vulnerabilities have been reduced, and `@pega/configs` has been replaced with `@pega/prettier-config` and `@pega/tsconfig`.
+      * Github: [PR-719](https://github.com/pegasystems/react-sdk/pull/719), [PR-723](https://github.com/pegasystems/react-sdk-components/pull/723)
+*   The `lodash.get`, `lodash.isequal`, `lodash.clonedeep` and `lodash.difference` packages have been replaced with `lodash-es`.
+      * Github: [PR-715](https://github.com/pegasystems/react-sdk/pull/715), [PR-725](https://github.com/pegasystems/react-sdk-components/pull/725)
+*   The following table lists the packages whose versions have been updated:
+
+| Package | Updated version |
+| :--- | :--- |
+| **@pega/auth** | 0.3.6 |
+| **@pega/constellationjs** | 25.1.4 |
+| **@pega/dx-component-builder-sdk** | 25.1.19 |
+| **@pega/react-sdk-components** | 25.1.13 |
+| **@pega/react-sdk-overrides** | 25.1.13 |
+| **qs** | 6.17.2 |
+| **webpack-dev-server** | 6.2.1 |
+
+
+
 # [25.1.12](https://github.com/pegasystems/react-sdk/tree/release/25.1.12) - Released: 03/08/2026
 
 ## Breaking changes
